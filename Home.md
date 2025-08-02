@@ -1,2 +1,2 @@
-Brief intro to ArcKeep
-Quick links to main sections
+1. Brief intro to ArcKeep
+2. Quick links to main sections
