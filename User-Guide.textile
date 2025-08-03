@@ -2,7 +2,7 @@
 
 h2. 📚 *Series functionality*
 
-h4. *What is a series?* 
+*What is a series?* 
 
 On the context of the ArcKeep app, a series is a collection of books. 
 
