@@ -2,7 +2,7 @@
 
 h2. 📚 *Series functionality*
 
-h3. *What is a series?* 
+h4. *What is a series?* 
 
 On the context of the ArcKeep app, a series is a collection of books. 
 
@@ -35,7 +35,7 @@ bq. <img width="1039" height="519" alt="image" src="https://github.com/user-atta
 4) When deleting the series information, a new modal will appear, where you need to type the series name before it allows you to delete it.
 
 bq. <img width="444" height="449" alt="image" src="https://github.com/user-attachments/assets/65e71a05-4371-4346-a61b-c5846790f7f5" />
-bq. <img width="444" height="236" alt="image" src="https://github.com/user-attachments/assets/5b112708-430f-4ea2-9c1f-cdd5dd22b078" />
+<img width="444" height="236" alt="image" src="https://github.com/user-attachments/assets/5b112708-430f-4ea2-9c1f-cdd5dd22b078" />
 
 5) After deleting a new popup will appear informing you if the series was deleted or not.
 
