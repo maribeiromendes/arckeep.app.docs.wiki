@@ -11,8 +11,8 @@ E.g: The Lord of the Rings Trilogy is a series that contains three books:
 * The Two Towers
 * The Return of the King
 
-As a FREE member you should be able to add 1 series.
-As a PLUS member you can add as many series as you want.
+As a *FREE member* you should be able to add *1 series*.
+As a *PLUS member* you can add *as many series as you want*.
 
 1) To add a new series, click on the button "+ New Series"
 
