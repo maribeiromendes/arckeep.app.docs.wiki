@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to ArcKeep! This guide will help you set up and start using the app quickly.
 
 ## Installation / Setup
