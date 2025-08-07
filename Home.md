@@ -22,4 +22,4 @@ ArcKeep is ideal for:
 
 ---
 
-👉 [Getting Started](/wiki/GettingStarted.md)
+👉 [Getting Started](https://github.com/maribeiromendes/arckeep.app.docs/wiki/GettingStarted)

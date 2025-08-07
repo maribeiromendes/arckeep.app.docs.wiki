@@ -1,2 +1,2 @@
 ---
-📚 [Back to Home](Home.md) | 🛠 [Troubleshooting](TroubleshootingFAQ.md) | 💬 [Contact Support](ContactSupportCommunity.md)
+📚 [Back to Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | 🛠 [Troubleshooting](https://github.com/maribeiromendes/arckeep.app.docs/wiki/TroubleshootingFAQ) | 💬 [Contact Support](https://github.com/maribeiromendes/arckeep.app.docs/wiki/ContactSupportCommunity)

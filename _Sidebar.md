@@ -1,27 +1,27 @@
 ## 🏠 Home
-- [Welcome to ArcKeep](Home.md)
+- [Welcome to ArcKeep](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home)
 
 ## 🚀 Getting Started
-- [Getting Started](GettingStarted.md)
-- [User Interface Tour](UserInterfaceTour.md)
+- [Getting Started](https://github.com/maribeiromendes/arckeep.app.docs/wiki/GettingStarted)
+- [User Interface Tour](https://github.com/maribeiromendes/arckeep.app.docs/wiki/UserInterfaceTour)
 
 ## 🔧 Core Features
-- [Series Management](SeriesManagement.md)
-- [Character Management](CharacterManagement.md)
-- [Location Management](LocationManagement.md)
-- [Timeline Management](TimelineManagement.md)
+- [Series Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/SeriesManagement)
+- [Character Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/CharacterManagement)
+- [Location Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/LocationManagement)
+- [Timeline Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/TimelineManagement)
 
 ## 🧠 Advanced
-- [Advanced Usage](AdvancedUsage.md)
+- [Advanced Usage](https://github.com/maribeiromendes/arckeep.app.docs/wiki/AdvancedUsage)
 
 ## 🛠 Troubleshooting
-- [Troubleshooting & FAQs](TroubleshootingFAQ.md)
+- [Troubleshooting & FAQs](https://github.com/maribeiromendes/arckeep.app.docs/wiki/TroubleshootingFAQ)
 
 ## 📦 Release Notes
-- [Release Notes](ReleaseNotes.md)
+- [Release Notes](https://github.com/maribeiromendes/arckeep.app.docs/wiki/ReleaseNotes)
 
 ## 📚 Glossary
-- [Glossary](Glossary.md)
+- [Glossary](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Glossary)
 
 ## 💬 Support & Community
-- [Contact / Support / Community](ContactSupportCommunity.md)
+- [Contact / Support / Community](https://github.com/maribeiromendes/arckeep.app.docs/wiki/ContactSupportCommunity)

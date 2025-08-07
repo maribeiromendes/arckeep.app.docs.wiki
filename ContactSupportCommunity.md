@@ -16,4 +16,4 @@ Feel free to reach out for help, share feedback, or join discussions with other 
 ---
 
 ---
-Previous: [Glossary](Glossary.md) | Return to the [Wiki Home](Home.md)
+Previous: [Glossary](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Glossary) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home)

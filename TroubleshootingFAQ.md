@@ -39,4 +39,4 @@ A: Use the "Help" menu in the app or visit the official support page.
 ---
 
 ---
-Previous: [Advanced Usage](AdvancedUsage.md) | Return to the [Wiki Home](Home.md) | Next: [Release Notes](ReleaseNotes.md)
+Previous: [Advanced Usage](https://github.com/maribeiromendes/arckeep.app.docs/wiki/AdvancedUsage) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | Next: [Release Notes](https://github.com/maribeiromendes/arckeep.app.docs/wiki/ReleaseNotes)

@@ -37,6 +37,6 @@ Welcome to ArcKeep! This guide will help you set up and start using the app quic
 ---
 
 
-Return to the [Wiki Home](Home.md)
+Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home)
 
-Continue to [User Interface Tour](UserInterfaceTour.md)
+Continue to [User Interface Tour](https://github.com/maribeiromendes/arckeep.app.docs/wiki/UserInterfaceTour)
