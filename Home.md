@@ -33,4 +33,4 @@ ArcKeep is for authors, especially those who write book
 
 ---
 
-👉 [Getting Started](https://github.com/maribeiromendes/arckeep.app.docs/wiki/GettingStarted)
+👉 [Getting Started](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Getting-Started)

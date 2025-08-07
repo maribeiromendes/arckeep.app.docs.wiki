@@ -31,4 +31,4 @@ An AI-powered tool for analyzing and optimizing story timelines.
 ---
 
 ---
-Previous: [Release Notes](https://github.com/maribeiromendes/arckeep.app.docs/wiki/ReleaseNotes) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | Next: [Contact / Support / Community](https://github.com/maribeiromendes/arckeep.app.docs/wiki/ContactSupportCommunity)
+Previous: [Release Notes](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Release-Notes) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | Next: [Contact / Support / Community](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Support)

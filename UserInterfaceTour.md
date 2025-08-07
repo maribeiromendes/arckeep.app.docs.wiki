@@ -31,4 +31,4 @@ Below are example screenshots to help you get familiar with the layout:
 
 
 ---
-Previous: [Getting Started](https://github.com/maribeiromendes/arckeep.app.docs/wiki/GettingStarted) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | Next: [Series Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/SeriesManagement)
+Previous: [Getting Started](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Getting-Started) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | Next: [Series Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Series-Management)

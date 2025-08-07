@@ -25,4 +25,4 @@ ArcKeep's Character Management module helps you track character details, status,
 ---
 
 ---
-Previous: [Series Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/SeriesManagement) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | Next: [Location Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/LocationManagement)
+Previous: [Series Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Series-Management) | Return to the [Wiki Home](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Home) | Next: [Location Management](https://github.com/maribeiromendes/arckeep.app.docs/wiki/Location-Management)
