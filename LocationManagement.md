@@ -25,4 +25,4 @@ ArcKeep's Location Management module helps you catalog and describe settings for
 ---
 
 ---
-Previous: [Character Management](../../arckeep.app.docs/CharacterManagement.md) | Return to the [Wiki Home](../../arckeep.app.docs/README.md) | Next: [Timeline Management](../../arckeep.app.docs/TimelineManagement.md)
+Previous: [Character Management](CharacterManagement.md) | Return to the [Wiki Home](Home.md) | Next: [Timeline Management](TimelineManagement.md)

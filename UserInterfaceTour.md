@@ -21,9 +21,9 @@ The dashboard is your central hub, providing quick access to your projects, docu
 
 Below are example screenshots to help you get familiar with the layout:
 
-![Dashboard Screenshot](../arckeep.app/docs/images/dashboard.png)
+![Dashboard Screenshot](/wiki/images/dashboard.png)
 
-![Menus and Buttons](../arckeep.app/docs/images/menus.png)
+![Menus and Buttons](/wiki/images/menus.png)
 
 *Tip: You can add GIFs or more screenshots to illustrate workflows and features.*
 
@@ -31,4 +31,4 @@ Below are example screenshots to help you get familiar with the layout:
 
 
 ---
-Previous: [Getting Started](../../arckeep.app.docs/GettingStarted.md) | Return to the [Wiki Home](../../arckeep.app.docs/README.md) | Next: [Series Management](../../arckeep.app.docs/SeriesManagement.md)
+Previous: [Getting Started](GettingStarted.md) | Return to the [Wiki Home](Home.md) | Next: [Series Management](SeriesManagement.md)

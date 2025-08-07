@@ -22,4 +22,4 @@ Stay up to date with the latest changes, features, and fixes in ArcKeep.
 ---
 
 ---
-Previous: [Troubleshooting & FAQs](../../arckeep.app.docs/TroubleshootingFAQ.md) | Return to the [Wiki Home](../../arckeep.app.docs/README.md) | Next: [Glossary](../../arckeep.app.docs/Glossary.md)
+Previous: [Troubleshooting & FAQs](TroubleshootingFAQ.md) | Return to the [Wiki Home](Home.md) | Next: [Glossary](Glossary.md)

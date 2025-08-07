@@ -25,4 +25,4 @@ ArcKeep's Series Management module helps you organize your writing projects by s
 ---
 
 ---
-Previous: [User Interface Tour](../../arckeep.app.docs/UserInterfaceTour.md) | Return to the [Wiki Home](../../arckeep.app.docs/README.md) | Next: [Character Management](../../arckeep.app.docs/CharacterManagement.md)
+Previous: [User Interface Tour](UserInterfaceTour.md) | Return to the [Wiki Home](Home.md) | Next: [Character Management](CharacterManagement.md)

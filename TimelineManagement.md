@@ -25,4 +25,4 @@ ArcKeep's Timeline Management module helps you visualize and organize events in 
 ---
 
 ---
-Previous: [Location Management](../../arckeep.app.docs/LocationManagement.md) | Return to the [Wiki Home](../../arckeep.app.docs/README.md) | Next: [Advanced Usage](../../arckeep.app.docs/AdvancedUsage.md)
+Previous: [Location Management](LocationManagement.md) | Return to the [Wiki Home](Home.md) | Next: [Advanced Usage](AdvancedUsage.md)

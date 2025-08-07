@@ -1,5 +1,5 @@
 ## 🏠 Home
-- [Welcome to ArcKeep](README.md)
+- [Welcome to ArcKeep](Home.md)
 
 ## 🚀 Getting Started
 - [Getting Started](GettingStarted.md)

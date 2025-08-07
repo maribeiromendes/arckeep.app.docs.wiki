@@ -26,4 +26,4 @@ Leverage AI-powered tools to analyze and optimize your story timelines.
 ---
 
 ---
-Previous: [Timeline Management](../../arckeep.app.docs/TimelineManagement.md) | Return to the [Wiki Home](../../arckeep.app.docs/README.md) | Next: [Troubleshooting & FAQs](../../arckeep.app.docs/TroubleshootingFAQ.md)
+Previous: [Timeline Management](TimelineManagement.md) | Return to the [Wiki Home](Home.md) | Next: [Troubleshooting & FAQs](TroubleshootingFAQ.md)

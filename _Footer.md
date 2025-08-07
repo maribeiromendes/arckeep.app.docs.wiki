@@ -1,2 +1,2 @@
 ---
-📚 [Back to Home](README.md) | 🛠 [Troubleshooting](TroubleshootingFAQ.md) | 💬 [Contact Support](ContactSupportCommunity.md)
+📚 [Back to Home](Home.md) | 🛠 [Troubleshooting](TroubleshootingFAQ.md) | 💬 [Contact Support](ContactSupportCommunity.md)
